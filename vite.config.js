@@ -6,6 +6,5 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     dedupe: ['react', 'react-dom'],
-    base: 'Project-01-Basic-POS-Deploy'
   },
 })
